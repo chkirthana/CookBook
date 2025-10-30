@@ -16,7 +16,7 @@
 /* Begin PBXFileReference section */
 		833F80AC2EB33D2A000A8CB5 /* GoogleAuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuthViewModel.swift; sourceTree = "<group>"; };
 		833F80AE2EB33D2D000A8CB5 /* testContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = testContentView.swift; sourceTree = "<group>"; };
-		833F80B52EB33EBC000A8CB5 /* CookBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = CookBook.app; path = "/Users/nxtwave/Desktop/Chennuri/CookBook/build/Debug-iphoneos/CookBook.app"; sourceTree = "<absolute>"; };
+		833F80C62EB34420000A8CB5 /* CookBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = CookBook.app; path = "/Users/nxtwave/Desktop/CookBook/CookBook/build/Debug-iphoneos/CookBook.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -86,7 +86,7 @@
 				833F80B32EB33D7A000A8CB5 /* GoogleSignInSwift */,
 			);
 			productName = CookBook;
-			productReference = 833F80B52EB33EBC000A8CB5 /* CookBook.app */;
+			productReference = 833F80C62EB34420000A8CB5 /* CookBook.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
